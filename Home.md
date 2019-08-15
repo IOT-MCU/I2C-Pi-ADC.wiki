@@ -1,1 +1,40 @@
 Welcome to the I2C-Pi-ADC wiki!
+# DESCRIPTION
+The Raspberry Pi is an excellent small board computer that you can use to control digital inputs & outputs.  However what do you do when you want to read an analog signal, like what you might get from a thermistor, potentiometer, or many other types of sensors?  Don't give up!  By connecting a small analog to digital converter (ADC) chip to the Pi you can open up the world of analog signals to your Raspberry Pi programs!
+So we designed a ADS1115 Pi ADC module to helper you read the analog signal. The ADS1115 provides 16-bit precision at 860 samples/second over I2C. The chip can be configured as 4 single-ended input channels, or two differential channels. As a nice bonus, it even includes a programmable gain amplifier, up to x16, to help boost up smaller single/differential signals to the full range. It is a great general purpose 16 bit converter.
+Works perfectly with any Raspberry Pi including the Pi 1, Pi 2, Pi 3, Pi Zero, A+, B+ etc.
+# Hardware
+1.Any Raspberry pi you have
+2.I2C Pi ADC
+
+# Hardware connection
+Just plug your IIC Pi OLED on your pi will ok. 
+![](https://github.com/IOT-MCU/I2C-Pi-ADC/blob/master/picture/I2C%20Pi%20ADC%20v1.0.JPG)
+# usage
+Update Your Pi and Python
+sudo apt-get update
+sudo apt-get upgrade
+and
+sudo pip3 install --upgrade setuptools
+If above doesn't work try
+sudo apt-get install python3-pip
+
+Enable I2C Interface
+You can refer here.
+
+Install OLED Python Library
+git clone https://github.com/adafruit/Adafruit_Python_SSD1306.git
+cd Adafruit_Python_SSD1306
+sudo python setup.py install
+
+Example Python Scripts
+cd examples
+In there you should find a number of example scripts such as :
+
+animate.py
+buttons.py
+image.py
+shapes.py
+stats.py
+These examples can be run using:
+python shapes.py
