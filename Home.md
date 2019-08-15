@@ -14,14 +14,14 @@ Just plug your IIC Pi OLED on your pi will ok.
 ## Enable I2C Interface
 You can refer [here](https://www.raspberrypi-spy.co.uk/2014/11/enabling-the-i2c-interface-on-the-raspberry-pi/).
 ## Library Install
-Note that before you install the library your Raspberry Pi must be connected to the internet through a wired or wireless network connection.
-`sudo apt-get update`
-`sudo apt-get install git build-essential python-dev`
-`git clone https://github.com/adafruit/Adafruit_Python_ADS1x15.git`
-`cd Adafruit_Python_ADS1x15`
-`sudo python setup.py install`
-`cd ~/Adafruit_Python_ADS1x15/examples`
- Run the simpletest.py code by executing at the terminal:
-`sudo python simpletest.py`
-The example will print out a table with all of the ADC channels and their values.  Every half second a new row will be printed with the latest channel values.  For example you might see output like:
+Note that before you install the library your Raspberry Pi must be connected to the internet through a wired or wireless network connection.<br>
+`sudo apt-get update`<br>
+`sudo apt-get install git build-essential python-dev`<br>
+`git clone https://github.com/adafruit/Adafruit_Python_ADS1x15.git`<br>
+`cd Adafruit_Python_ADS1x15`<br>
+`sudo python setup.py install`<br>
+`cd ~/Adafruit_Python_ADS1x15/examples`<br>
+ Run the simpletest.py code by executing at the terminal:<br>
+`sudo python simpletest.py`<br>
+The example will print out a table with all of the ADC channels and their values.  Every half second a new row will be printed with the latest channel values.  For example you might see output like:<br>
 ![](https://github.com/IOT-MCU/I2C-Pi-ADC/blob/master/picture/I2C%20Pi%20ADC%20v1.0-1.png)
