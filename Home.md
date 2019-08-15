@@ -11,30 +11,17 @@ Works perfectly with any Raspberry Pi including the Pi 1, Pi 2, Pi 3, Pi Zero, A
 Just plug your IIC Pi OLED on your pi will ok. 
 ![](https://github.com/IOT-MCU/I2C-Pi-ADC/blob/master/picture/I2C%20Pi%20ADC%20v1.0.JPG)
 # usage
-Update Your Pi and Python
-sudo apt-get update
-sudo apt-get upgrade
-and
-sudo pip3 install --upgrade setuptools
-If above doesn't work try
-sudo apt-get install python3-pip
-
-Enable I2C Interface
-You can refer here.
-
-Install OLED Python Library
-git clone https://github.com/adafruit/Adafruit_Python_SSD1306.git
-cd Adafruit_Python_SSD1306
-sudo python setup.py install
-
-Example Python Scripts
-cd examples
-In there you should find a number of example scripts such as :
-
-animate.py
-buttons.py
-image.py
-shapes.py
-stats.py
-These examples can be run using:
-python shapes.py
+## Enable I2C Interface
+You can refer [here](https://www.raspberrypi-spy.co.uk/2014/11/enabling-the-i2c-interface-on-the-raspberry-pi/).
+## Library Install
+Note that before you install the library your Raspberry Pi must be connected to the internet through a wired or wireless network connection.
+`sudo apt-get update`
+`sudo apt-get install git build-essential python-dev`
+`git clone https://github.com/adafruit/Adafruit_Python_ADS1x15.git`
+`cd Adafruit_Python_ADS1x15`
+`sudo python setup.py install`
+`cd ~/Adafruit_Python_ADS1x15/examples`
+ Run the simpletest.py code by executing at the terminal:
+`sudo python simpletest.py`
+The example will print out a table with all of the ADC channels and their values.  Every half second a new row will be printed with the latest channel values.  For example you might see output like:
+![](https://github.com/IOT-MCU/I2C-Pi-ADC/blob/master/picture/I2C%20Pi%20ADC%20v1.0-1.png)
