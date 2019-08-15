@@ -4,7 +4,7 @@ The Raspberry Pi is an excellent small board computer that you can use to contro
 So we designed a ADS1115 Pi ADC module to helper you read the analog signal. The ADS1115 provides 16-bit precision at 860 samples/second over I2C. The chip can be configured as 4 single-ended input channels, or two differential channels. As a nice bonus, it even includes a programmable gain amplifier, up to x16, to help boost up smaller single/differential signals to the full range. It is a great general purpose 16 bit converter.
 Works perfectly with any Raspberry Pi including the Pi 1, Pi 2, Pi 3, Pi Zero, A+, B+ etc.
 # Hardware
-1.Any Raspberry pi you have
+1.Any Raspberry pi you have<br>
 2.I2C Pi ADC
 
 # Hardware connection
